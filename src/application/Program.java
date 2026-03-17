@@ -10,6 +10,7 @@ import java.util.Scanner;
 public class Program {
     public static void main (String[] args) throws ParseException {
 
+
         Scanner scanner = new Scanner(System.in);
         SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");
 
@@ -19,7 +20,6 @@ public class Program {
         Date checkIn = sdf.parse(scanner.next());
         System.out.print("Check-out date (dd/MM/yyyy): ");
         Date checkOut = sdf.parse(scanner.next());
-
 
         if (!checkOut.after(checkIn)){
             System.out.println("Error in reservation: Check-out date must be after check-in date");
